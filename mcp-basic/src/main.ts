@@ -35,6 +35,26 @@ function createServer() {
     },
   );
 
+  // Create a tool with parameters
+  server.registerTool(
+    "ping-server-params",
+    {
+      description: "Tool to revert params name",
+      inputSchema: z.object({ word: z.string() }),
+    },
+    async ({ word }) => {
+      const revertWord = word.split("").reverse().join("");
+      return {
+        content: [
+          {
+            type: "text",
+            text: `The reversed word ${word} is ${revertWord}`,
+          },
+        ],
+      };
+    },
+  );
+
   return server;
 }
 
