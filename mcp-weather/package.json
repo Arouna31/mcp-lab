@@ -1,0 +1,21 @@
+{
+  "name": "mcp-basic",
+  "version": "1.0.0",
+  "description": "Weather MCP server",
+  "license": "ISC",
+  "author": "Faical KINDA",
+  "type": "module",
+  "main": "main.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc && node -e \"require('fs').chmodSync('build/main.js', '755')\""
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}

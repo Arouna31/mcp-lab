@@ -1,10 +1,6 @@
 import { McpServer } from "@modelcontextprotocol/server";
-import {
-  serveStdio,
-  StdioServerTransport,
-} from "@modelcontextprotocol/server/stdio";
+import { serveStdio } from "@modelcontextprotocol/server/stdio";
 import { z } from "zod";
-import { version } from "zod/v4/core";
 
 // Create MCP server factory
 
